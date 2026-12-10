@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portfolio of Balu Pasupuleti — Software Developer specializing in Full-Stack Web Development, Python, Java, SQL, and Generative AI."
+  />
+  <title>Balu Pasupuleti | Developer Portfolio</title>
+
+  <!-- Google Fonts: Space Grotesk (Display), Plus Jakarta Sans (Body), JetBrains Mono (Code/Tags) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome 6 Free (Tech Brand & Social Icons) -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient Animated Background Layer -->
+  <div class="ambient-bg" aria-hidden="true">
+    <canvas id="particle-canvas"></canvas>
+    <div class="aurora-orb orb-purple"></div>
+    <div class="aurora-orb orb-blue"></div>
+    <div class="aurora-orb orb-cyan"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo" aria-label="Balu Pasupuleti Home">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-text">BP</span>
+        <span class="logo-bracket">/&gt;</span>
+        <span class="logo-name">Balu Pasupuleti</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-nav">
+          <span>Let's Talk</span>
+          <i data-lucide="arrow-up-right" class="icon-sm"></i>
+        </a>
+        <button
+          class="mobile-toggle"
+          id="mobile-toggle"
+          aria-label="Toggle Navigation Menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#hero" class="mobile-link">01. Home</a>
+        <a href="#about" class="mobile-link">02. About</a>
+        <a href="#skills" class="mobile-link">03. Skills</a>
+        <a href="#projects" class="mobile-link">04. Projects</a>
+        <a href="#contact" class="mobile-link">05. Contact</a>
+        <a href="#contact" class="btn btn-primary mobile-cta">
+          <span>Contact Me</span>
+          <i data-lucide="send" class="icon-sm"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Hero Left Content -->
+        <div class="hero-content">
+          <div class="status-pill hero-anim">
+            <span class="pulse-dot"></span>
+            <span data-config="availabilityText">Open to Campus Placements &amp; Software Roles</span>
+          </div>
+
+          <h1 class="hero-title hero-anim">
+            Hi, I'm <span class="gradient-text">Balu Pasupuleti</span>
+          </h1>
+
+          <div class="typing-wrapper hero-anim" aria-live="polite">
+            <span class="typing-prefix">Building as a </span>
+            <span class="typed-role" id="typed-role">Full-Stack Developer</span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <p class="hero-description hero-anim">
+            A driven Computer Science developer crafting scalable web applications,
+            intelligent AI-assisted tools, and clean user experiences. Combining strong
+            fundamentals in Java, Python, and SQL with modern frontend engineering to
+            solve real-world problems.
+          </p>
+
+          <div class="hero-cta hero-anim">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <span>View My Projects</span>
+              <i data-lucide="layers" class="icon-sm"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <i data-lucide="mail" class="icon-sm"></i>
+            </a>
+          </div>
+
+          <div class="hero-footer-bar hero-anim">
+            <div class="social-pills">
+              <a
+                href="#github-placeholder"
+                class="social-icon-btn"
+                data-link="github"
+                aria-label="GitHub Profile"
+                title="GitHub Profile"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="#linkedin-placeholder"
+                class="social-icon-btn"
+                data-link="linkedin"
+                aria-label="LinkedIn Profile"
+                title="LinkedIn Profile"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn</span>
+              </a>
+            </div>
+
+            <div class="hero-divider" aria-hidden="true"></div>
+
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <span class="metric-val">2</span>
+                <span class="metric-lbl">Featured Projects</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-val">7</span>
+                <span class="metric-lbl">Core Tech</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Transparent portrait with orbital graphics -->
+        <div class="hero-visual hero-anim">
+          <div class="orbital-stage">
+            <div class="hero-effects" aria-hidden="true">
+              <div class="orbit-ring orbit-outer"></div>
+              <div class="orbit-ring orbit-middle"></div>
+              <div class="orbit-ring orbit-inner"></div>
+              <div class="profile-glow-halo"></div>
+              <div class="hero-wave"></div>
+              <span class="hero-trail trail-one"></span>
+              <span class="hero-trail trail-two"></span>
+              <span class="hero-particle particle-one"></span>
+              <span class="hero-particle particle-two"></span>
+              <span class="hero-particle particle-three"></span>
+              <span class="hero-particle particle-four"></span>
+              <span class="hero-particle particle-five"></span>
+            </div>
+
+            <!-- Floating Tech Orbit Badges -->
+            <div class="floating-badge badge-top-left" aria-hidden="true">
+              <i data-lucide="sparkles" class="icon-xs"></i>
+              <span>Gen AI</span>
+            </div>
+            <div class="floating-badge badge-top-right" aria-hidden="true">
+              <i data-lucide="code-2" class="icon-xs"></i>
+              <span>&lt;Code /&gt;</span>
+            </div>
+            <div class="floating-badge badge-bottom-left" aria-hidden="true">
+              <i data-lucide="database" class="icon-xs"></i>
+              <span>SQL</span>
+            </div>
+            <div class="floating-badge badge-bottom-right" aria-hidden="true">
+              <i data-lucide="cpu" class="icon-xs"></i>
+              <span>Python &amp; Java</span>
+            </div>
+
+            <div class="profile-frame" id="profile-frame">
+              <div class="profile-placeholder is-hidden" id="profile-placeholder">
+                <div class="placeholder-scanline" aria-hidden="true"></div>
+                <div class="placeholder-avatar-icon">
+                  <i data-lucide="user-round" class="avatar-svg"></i>
+                </div>
+                <span class="placeholder-monogram">BP</span>
+                <span class="placeholder-hint">Profile Photo Placeholder</span>
+              </div>
+              <img
+                id="profile-photo"
+                class="profile-photo"
+                src="assets/images/profile-cutout.png"
+                alt="Balu Pasupuleti"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down Cue -->
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About Section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll to explore</span>
+      </a>
+    </section>
+
+    <!-- ==================== 2. ABOUT SECTION ==================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">01 // ABOUT ME</span>
+          <h2 class="section-title">
+            Engineering with <span class="gradient-text">Purpose &amp; Precision</span>
+          </h2>
+          <p class="section-subtitle">
+            Blending foundational computer science principles with futuristic interface craft.
+          </p>
+        </div>
+
+        <div class="about-bento">
+          <!-- Introduction Card -->
+          <article class="glass-card bento-intro spotlight-card reveal-up">
+            <div class="card-header-row">
+              <div class="about-profile-group">
+                <div class="about-avatar-frame">
+                  <img
+                    src="assets/images/profile.jpg"
+                    alt="Balu Pasupuleti"
+                    class="about-avatar-photo"
+                  />
+                </div>
+                <div class="about-identity">
+                  <span class="about-identity-name">Balu Pasupuleti</span>
+                  <span class="about-identity-role">Software &amp; AI Developer</span>
+                </div>
+              </div>
+              <span class="card-tag">Developer Profile</span>
+            </div>
+            <h3 class="card-title">Who I Am</h3>
+            <p class="card-text">
+              I'm <strong>Balu Pasupuleti</strong>, an aspiring software developer passionate about
+              building responsive web interfaces, intelligent AI-powered assistants, and
+              data-driven applications. I enjoy turning complex requirements into clean,
+              maintainable code and polished user experiences that make an immediate impact.
+            </p>
+            <p class="card-text">
+              Currently preparing for campus placements, I focus on writing well-structured
+              solutions across frontend and backend stacks while continuously exploring
+              Generative AI workflows.
+            </p>
+            <div class="intro-highlights">
+              <div class="highlight-pill">
+                <i data-lucide="check-circle-2" class="icon-xs"></i>
+                <span>Clean UI Architecture</span>
+              </div>
+              <div class="highlight-pill">
+                <i data-lucide="check-circle-2" class="icon-xs"></i>
+                <span>AI-First Mindset</span>
+              </div>
+              <div class="highlight-pill">
+                <i data-lucide="check-circle-2" class="icon-xs"></i>
+                <span>Fast Learner</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Career Objective Card -->
+          <article class="glass-card bento-objective spotlight-card reveal-up">
+            <div class="card-header-row">
+              <div class="icon-box icon-blue">
+                <i data-lucide="target" class="icon-md"></i>
+              </div>
+              <span class="card-tag">Career Goal</span>
+            </div>
+            <h3 class="card-title">Career Objective</h3>
+            <p class="card-text">
+              Seeking a Software Developer / Full-Stack Engineering role at a forward-thinking
+              technology organization where I can apply my proficiency in Java, Python,
+              JavaScript, SQL, and Generative AI to build scalable products, collaborate with
+              high-performing teams, and grow as a versatile engineer.
+            </p>
+          </article>
+
+          <!-- Personal Interests Card -->
+          <article class="glass-card bento-interests spotlight-card reveal-up">
+            <div class="card-header-row">
+              <div class="icon-box icon-purple">
+                <i data-lucide="compass" class="icon-md"></i>
+              </div>
+              <span class="card-tag">Beyond Code</span>
+            </div>
+            <h3 class="card-title">Personal Interests</h3>
+            <p class="card-text">
+              Curiosities that fuel my creativity and problem-solving edge:
+            </p>
+            <div class="interests-grid">
+              <div class="interest-chip">
+                <i data-lucide="sparkles" class="icon-xs"></i>
+                <span>Generative AI &amp; Agents</span>
+              </div>
+              <div class="interest-chip">
+                <i data-lucide="palette" class="icon-xs"></i>
+                <span>Futuristic UI Design</span>
+              </div>
+              <div class="interest-chip">
+                <i data-lucide="mic" class="icon-xs"></i>
+                <span>Voice Interfaces</span>
+              </div>
+              <div class="interest-chip">
+                <i data-lucide="puzzle" class="icon-xs"></i>
+                <span>Algorithmic Puzzles</span>
+              </div>
+              <div class="interest-chip">
+                <i data-lucide="plane" class="icon-xs"></i>
+                <span>Tech &amp; Travel Products</span>
+              </div>
+              <div class="interest-chip">
+                <i data-lucide="activity" class="icon-xs"></i>
+                <span>Health-Tech Analytics</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SKILLS SECTION ==================== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">02 // TECHNICAL ARSENAL</span>
+          <h2 class="section-title">
+            Technologies &amp; <span class="gradient-text">Core Skills</span>
+          </h2>
+          <p class="section-subtitle">
+            A versatile toolkit spanning web engineering, object-oriented programming, databases, and AI.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- HTML5 -->
+          <article class="glass-card skill-card spotlight-card reveal-up" data-accent="orange">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-html">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <span class="skill-badge">Frontend</span>
+            </div>
+            <h3 class="skill-name">HTML5</h3>
+            <p class="skill-desc">
+              Semantic document structure, accessible ARIA patterns, and SEO-friendly layouts.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 92%"></div>
+            </div>
+          </article>
+
+          <!-- CSS3 -->
+          <article class="glass-card skill-card spotlight-card reveal-up" data-accent="blue">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-css">
+                <i class="fa-brands fa-css3-alt"></i>
+              </div>
+              <span class="skill-badge">Styling &amp; Motion</span>
+            </div>
+            <h3 class="skill-name">CSS3</h3>
+            <p class="skill-desc">
+              Responsive Grid/Flexbox systems, glassmorphism, custom properties, and fluid animations.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 90%"></div>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="glass-card skill-card spotlight-card reveal-up" data-accent="yellow">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-js">
+                <i class="fa-brands fa-js"></i>
+              </div>
+              <span class="skill-badge">Interactive Logic</span>
+            </div>
+            <h3 class="skill-name">JavaScript</h3>
+            <p class="skill-desc">
+              Modern ES6+, asynchronous API integration, state handling, and interactive DOM motion.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 88%"></div>
+            </div>
+          </article>
+
+          <!-- Python -->
+          <article class="glass-card skill-card spotlight-card reveal-up" data-accent="cyan">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-python">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <span class="skill-badge">Backend &amp; AI</span>
+            </div>
+            <h3 class="skill-name">Python</h3>
+            <p class="skill-desc">
+              Automation scripts, voice &amp; AI pipelines, data processing, and clean algorithmic code.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 86%"></div>
+            </div>
+          </article>
+
+          <!-- Java -->
+          <article class="glass-card skill-card spotlight-card reveal-up" data-accent="red">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-java">
+                <i class="fa-brands fa-java"></i>
+              </div>
+              <span class="skill-badge">OOP &amp; DSA</span>
+            </div>
+            <h3 class="skill-name">Java</h3>
+            <p class="skill-desc">
+              Object-oriented architecture, collections framework, and placement-ready problem solving.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 84%"></div>
+            </div>
+          </article>
+
+          <!-- SQL -->
+          <article class="glass-card skill-card spotlight-card reveal-up" data-accent="indigo">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-sql">
+                <i data-lucide="database"></i>
+              </div>
+              <span class="skill-badge">Data Layer</span>
+            </div>
+            <h3 class="skill-name">SQL</h3>
+            <p class="skill-desc">
+              Relational schema design, multi-table joins, aggregations, and query optimization.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 85%"></div>
+            </div>
+          </article>
+
+          <!-- Generative AI -->
+          <article class="glass-card skill-card skill-card-featured spotlight-card reveal-up" data-accent="purple">
+            <div class="skill-card-top">
+              <div class="skill-icon-wrap skill-genai">
+                <i data-lucide="sparkles"></i>
+              </div>
+              <span class="skill-badge badge-ai">Emerging Tech</span>
+            </div>
+            <h3 class="skill-name">Generative AI</h3>
+            <p class="skill-desc">
+              LLM prompt engineering, custom voice AI workflows, intelligent assistants, and rapid AI prototyping.
+            </p>
+            <div class="skill-meter">
+              <div class="skill-meter-fill" style="--level: 88%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. PROJECTS SECTION ==================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-eyebrow">03 // FEATURED WORK</span>
+          <h2 class="section-title">
+            Selected <span class="gradient-text">Projects</span>
+          </h2>
+          <p class="section-subtitle">
+            Real-world concepts built to demonstrate technical depth, UI polish, and problem-solving.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: TourMate -->
+          <article class="glass-card project-card spotlight-card">
+            <div class="project-media">
+              <img
+                src="assets/images/tourmate-preview.png"
+                alt="TourMate project preview"
+                class="project-img"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="project-content">
+              <div class="project-heading-row">
+                <h3 class="project-title">TourMate</h3>
+                <span class="project-type">Web App</span>
+              </div>
+              <p class="project-desc">
+                An intelligent travel companion platform designed to help travelers discover
+                destinations, organize day-by-day itineraries, and explore curated local experiences
+                through a sleek responsive interface.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">UI/UX</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://balu-3026.github.io/TourMate/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-card-primary"
+                  data-link="projects.tourmate.demo"
+                  data-project-name="TourMate Live Demo"
+                >
+                  <span>Live Demo</span>
+                  <i data-lucide="external-link" class="icon-xs"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Sentinel -->
+          <article class="glass-card project-card spotlight-card">
+            <div class="project-media">
+              <img
+                src="assets/images/sentinel-preview.png"
+                alt="Sentinel project preview"
+                class="project-img project-img-sentinel"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+
+            <div class="project-content">
+              <div class="project-heading-row">
+                <h3 class="project-title">Sentinel</h3>
+                <span class="project-type">Security &amp; AI</span>
+              </div>
+              <p class="project-desc">
+                An intelligent monitoring and anomaly-detection system built to evaluate
+                real-time activity signals, highlight potential risks, and present clear
+                operational insights through a responsive command dashboard.
+              </p>
+              <div class="project-tags">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">SQL</span>
+                <span class="tech-tag">Generative AI</span>
+              </div>
+              <div class="project-actions">
+                <a
+                  href="https://sen-tinal-nine.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-card-primary"
+                  data-link="projects.sentinel.demo"
+                  data-project-name="Sentinel Live Demo"
+                >
+                  <span>Live Demo</span>
+                  <i data-lucide="external-link" class="icon-xs"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="glass-card contact-panel spotlight-card reveal-up">
+          <div class="contact-glow-border" aria-hidden="true"></div>
+
+          <div class="contact-content">
+            <span class="section-eyebrow">04 // CONNECT WITH ME</span>
+            <h2 class="section-title">
+              Ready to Contribute to Your <span class="gradient-text">Engineering Team</span>
+            </h2>
+            <p class="contact-subtitle">
+              Whether you're a campus placement recruiter, hiring manager, or fellow developer,
+              I'd love to discuss software engineering opportunities, internships, and innovative
+              projects.
+            </p>
+
+            <!-- Direct Email Box with Mailto + Copy -->
+            <div class="email-card">
+              <div class="email-info">
+                <span class="email-label">Direct Email</span>
+                <a
+                  href="mailto:balupasupuleti3026@gmail.com"
+                  class="email-address"
+                  id="contact-email-link"
+                  data-config-email
+                >
+                  balupasupuleti3026@gmail.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="btn btn-copy"
+                id="copy-email-btn"
+                aria-label="Copy email address"
+              >
+                <i data-lucide="copy" class="icon-xs"></i>
+                <span>Copy</span>
+              </button>
+            </div>
+
+            <!-- Primary Contact & Social Actions -->
+            <div class="contact-actions">
+              <a
+                href="mailto:balupasupuleti3026@gmail.com?subject=Campus%20Placement%20Opportunity%20-%20Balu%20Pasupuleti"
+                class="btn btn-primary btn-glow"
+                id="contact-mailto-btn"
+              >
+                <i data-lucide="mail" class="icon-sm"></i>
+                <span>Contact Me via Email</span>
+              </a>
+
+              <a
+                href="#github-placeholder"
+                class="btn btn-secondary"
+                data-link="github"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub Profile</span>
+              </a>
+
+              <a
+                href="#linkedin-placeholder"
+                class="btn btn-secondary"
+                data-link="linkedin"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span>LinkedIn Profile</span>
+              </a>
+            </div>
+
+            <!-- Social Media Icons Bar -->
+            <div class="contact-socials" aria-label="Social Media Links">
+              <a
+                href="#github-placeholder"
+                class="social-circle"
+                data-link="github"
+                aria-label="GitHub"
+                title="GitHub"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a
+                href="#linkedin-placeholder"
+                class="social-circle"
+                data-link="linkedin"
+                aria-label="LinkedIn"
+                title="LinkedIn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+              <a
+                href="mailto:balupasupuleti3026@gmail.com"
+                class="social-circle"
+                id="social-email-icon"
+                aria-label="Email"
+                title="Email Balu Pasupuleti"
+              >
+                <i data-lucide="mail" class="icon-sm"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-bracket">&lt;</span>BP<span class="logo-bracket">/&gt;</span>
+        <span class="footer-copy">
+          &copy; <span id="current-year">2026</span> Balu Pasupuleti. Crafted for Campus Placements.
+        </span>
+      </div>
+      <a href="#hero" class="back-to-top" aria-label="Back to top">
+        <span>Back to top</span>
+        <i data-lucide="arrow-up" class="icon-xs"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Interactive Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
+    <i data-lucide="info" class="icon-sm toast-icon"></i>
+    <span class="toast-message" id="toast-message"></span>
+  </div>
+
+  <!-- Scripts: Lucide Icons, GSAP + ScrollTrigger, Config, Particles, Main -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
